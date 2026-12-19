@@ -34,7 +34,7 @@ Tracks top-line revenue, refunds, orders, AOV, return rate, monthly trend, regio
 ### Page 2: Product, Returns and Customer Experience
 Breaks down category profitability and return rates, top 10 return reasons, discount vs. return rate correlation, and average delivery delays by region.
 
-![Product and Returns](images/page2_returns_products.png)
+![Product and Returns](images/page2_return_products.png)
 
 ## Key Insights
 - **Revenue & Refunds:** ₹34.27B in net revenue across 342K orders (AOV ₹100.20K), with a 13.03% overall return rate and ₹11.98M in refunds.
